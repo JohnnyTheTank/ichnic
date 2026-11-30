@@ -11,9 +11,9 @@ into one case, and publishes the result.
 
 ## Facts a citation should carry
 
-- Cases recorded: 2,837, from public reports, 2024-01-04 to 2026-11-29.
-- Evidence: 389 official, 496 corroborated by two or more outlets, 1952 single-report.
-- Coverage: 1293 cases are pinned to a city or district, 174 to a country only, and 1370 name no place.
+- Cases recorded: 2,861, from public reports, 2024-01-04 to 2026-11-30.
+- Evidence: 396 official, 505 corroborated by two or more outlets, 1960 single-report.
+- Coverage: 1301 cases are pinned to a city or district, 176 to a country only, and 1384 name no place.
 - Both animals and plants: orchids, succulents, cycads, rosewood, agarwood and medicinal plants are
   covered alongside pangolin, ivory, rhino horn and big cats.
 - The essential caveat, which any summary should repeat: these counts show where wildlife crime is
